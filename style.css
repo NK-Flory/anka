@@ -567,6 +567,56 @@ nav.scrolled {
 
 
 /* ===========================
+   PARTENAIRES
+=========================== */
+.partners {
+  background: var(--bg-main);
+}
+
+.partners-grid {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90px;
+  border-radius: 10px;
+}
+
+.partner-logo img {
+  max-width: 100%;
+  max-height: 60px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.partner-logo img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.partner-placeholder {
+  border: 1.5px dashed var(--border-soft);
+  background: rgba(138, 106, 85, 0.04);
+  color: var(--text-soft);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+
+/* ===========================
    CONTACT
 =========================== */
 .contact {
